@@ -1,0 +1,17 @@
+[project]
+name = "de-e2e-streaming"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "MKchethan", email = "chethanmudbasallar@gmail.com" }
+]
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+de-e2e-streaming = "de_e2e_streaming:main"
+
+[build-system]
+requires = ["uv_build>=0.13.14,<0.14.0"]
+build-backend = "uv_build"
